@@ -1,4 +1,3 @@
--- Hackathon, Grant & Scholarship Scout Schema (SQLite + FTS5 Full-Text Search)
 PRAGMA foreign_keys = ON;
 
 CREATE TABLE IF NOT EXISTS sources (
@@ -18,7 +17,7 @@ CREATE TABLE IF NOT EXISTS opportunities (
     category        TEXT NOT NULL CHECK (category IN ('hackathon', 'grant', 'scholarship', 'fellowship', 'bounty')),
     prize_amount    REAL NOT NULL DEFAULT 0 CHECK (prize_amount >= 0),
     currency        TEXT NOT NULL DEFAULT 'GBP',
-    deadline_date   TEXT NOT NULL, -- ISO YYYY-MM-DD
+    deadline_date   TEXT NOT NULL,
     is_remote       INTEGER NOT NULL DEFAULT 1,
     location        TEXT NOT NULL DEFAULT 'UK / Online',
     eligibility     TEXT NOT NULL DEFAULT 'Open to UK applicants',
@@ -54,7 +53,6 @@ CREATE TABLE IF NOT EXISTS saved_bookmarks (
 CREATE INDEX IF NOT EXISTS idx_opp_deadline ON opportunities(deadline_date ASC);
 CREATE INDEX IF NOT EXISTS idx_opp_category ON opportunities(category, deadline_date ASC);
 
--- SQLite FTS5 Virtual Table for instant full-text search
 CREATE VIRTUAL TABLE IF NOT EXISTS opportunities_fts USING fts5(
     title,
     organization,
@@ -82,7 +80,6 @@ CREATE TRIGGER IF NOT EXISTS trg_opp_au AFTER UPDATE ON opportunities BEGIN
     VALUES (new.id, new.title, new.organization, new.eligibility, new.location, new.description);
 END;
 
--- View: Opportunities enriched with days remaining, urgency bucket, tags, and bookmark status
 CREATE VIEW IF NOT EXISTS v_opportunities_enriched AS
 SELECT
     o.id,

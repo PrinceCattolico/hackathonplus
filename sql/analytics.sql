@@ -1,7 +1,5 @@
--- Showcase SQL Analytics Queries for Hackathon, Grant & Scholarship Scout
-
 -- [query: funding_by_category]
--- Aggregates active (non-expired) opportunity counts and funding/prize pools by category
+
 SELECT
     category,
     COUNT(*) AS open_opportunities,
@@ -14,7 +12,7 @@ GROUP BY category
 ORDER BY total_funding_pool DESC, open_opportunities DESC;
 
 -- [query: monthly_deadline_calendar]
--- Summarizes upcoming submission deadlines grouped by YYYY-MM
+
 SELECT
     strftime('%Y-%m', deadline_date) AS deadline_month,
     COUNT(*) AS total_deadlines,
@@ -26,7 +24,7 @@ GROUP BY strftime('%Y-%m', deadline_date)
 ORDER BY deadline_month ASC;
 
 -- [query: saved_pipeline]
--- Tracks your bookmarked & in-progress applications sorted by nearest deadline
+
 SELECT
     id,
     title,
@@ -44,7 +42,7 @@ WHERE bookmark_status != ''
 ORDER BY deadline_date ASC;
 
 -- [query: top_tags_open]
--- Most popular themes/topics across active opportunities
+
 SELECT
     t.name AS tag,
     COUNT(*) AS open_count,

@@ -1,5 +1,3 @@
-"""SQLite + FTS5 database layer and analytics engine for Opportunity Scout."""
-
 from __future__ import annotations
 
 from contextlib import contextmanager
@@ -85,7 +83,6 @@ def upsert_opportunity(
     feed_url: str = "",
     db_path: str | Path | None = None,
 ) -> int:
-    """Insert or update an opportunity using its deterministic fingerprint."""
     init_db(db_path)
     category = str(record.get("category", "hackathon")).lower()
     if category not in VALID_CATEGORIES:
@@ -197,7 +194,6 @@ def search_opportunities(
     limit: int = 100,
     db_path: str | Path | None = None,
 ) -> list[dict[str, Any]]:
-    """Query opportunities with optional SQLite FTS5 full-text search and filters."""
     init_db(db_path)
     clauses: list[str] = ["1 = 1"]
     params: list[Any] = []

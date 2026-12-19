@@ -1,5 +1,3 @@
-"""UK Computer Science RSS/Atom/JSON feed ingestor with SHA-256 deduplication."""
-
 from __future__ import annotations
 
 import email.utils
@@ -54,7 +52,6 @@ NON_CS_BLOCKLIST = (
 
 
 def compute_fingerprint(title: str, url: str, organization: str = "") -> str:
-    """Generate a deterministic hash to deduplicate opportunities across syncs."""
     key = (url.strip().lower() or f"{title.strip().lower()}|{organization.strip().lower()}")
     return hashlib.sha256(key.encode("utf-8")).hexdigest()[:24]
 
@@ -82,7 +79,6 @@ def _extract_prize_and_currency(text: str) -> tuple[float, str]:
 
 
 def detect_uk_location(text: str, default_location: str = "UK / Online") -> str:
-    """Detect a specific UK city from title/description or fall back cleanly."""
     lowered = (text or "").lower()
     for city_label in UK_LOCATIONS:
         city_name = city_label.split(",")[0].lower()
@@ -96,7 +92,6 @@ def detect_uk_location(text: str, default_location: str = "UK / Online") -> str:
 
 
 def is_uk_relevant(title: str, description: str, location: str = "", default_org: str = "") -> bool:
-    """Return True if an opportunity is UK-based or online and open to UK participants."""
     combined = f"{title} {description} {location} {default_org}".lower()
     if any(phrase in combined for phrase in NON_UK_EXCLUSIVE):
         return False
@@ -108,7 +103,6 @@ def is_uk_relevant(title: str, description: str, location: str = "", default_org
 
 
 def is_cs_relevant(title: str, description: str, category: str = "") -> bool:
-    """Return True only for Computer Science, software, data, AI, cyber, or computing listings."""
     combined = f"{title} {description}".lower()
     if any(re.search(rf"\b{re.escape(term)}\b", combined) for term in NON_CS_BLOCKLIST):
         return False
@@ -142,7 +136,6 @@ def parse_rss_xml(
     uk_only: bool = True,
     cs_only: bool = True,
 ) -> list[dict[str, Any]]:
-    """Parse RSS 2.0 or Atom XML into normalized UK Computer Science opportunity dicts."""
     root = ET.fromstring(xml_text)
     records: list[dict[str, Any]] = []
 
@@ -221,7 +214,6 @@ def load_feed_configs(feeds_path: Path) -> list[dict[str, Any]]:
 
 
 def fetch_feed_records(feed_cfg: dict[str, Any], timeout: int = 15) -> list[dict[str, Any]]:
-    """Fetch and parse a single configured RSS or JSON public feed."""
     url = str(feed_cfg.get("url", "")).strip()
     if not url:
         return []

@@ -1,5 +1,3 @@
-"""RFC-5545 .ics iCalendar generator for opportunity deadlines (zero dependencies)."""
-
 from __future__ import annotations
 
 from datetime import date, datetime, timedelta, timezone
@@ -17,7 +15,6 @@ def _escape_ics(text: str) -> str:
 
 
 def build_ics(opportunities: list[dict[str, Any]], calendar_name: str = "Opportunity Scout Deadlines") -> str:
-    """Generate a valid .ics iCalendar string with all-day deadline events + 3-day reminders."""
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     lines = [
         "BEGIN:VCALENDAR",

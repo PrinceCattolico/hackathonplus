@@ -1,5 +1,3 @@
-"""Command-line interface for Hackathon, Grant & Scholarship Scout."""
-
 from __future__ import annotations
 
 import argparse

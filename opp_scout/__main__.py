@@ -1,5 +1,3 @@
-"""Module entry point for `python -m opp_scout`."""
-
 import sys
 from .cli import main
 

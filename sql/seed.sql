@@ -1,5 +1,3 @@
--- UK-focused sample hackathons, grants, scholarships, fellowships & bounties (relative dates)
-
 INSERT OR IGNORE INTO sources (name, feed_type, feed_url) VALUES
 ('UK Curated Directory', 'manual', '');
 

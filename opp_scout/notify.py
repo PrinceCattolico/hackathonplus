@@ -1,5 +1,3 @@
-"""Daily UK Computer Science deadline snapshot exporter and Discord notifier."""
-
 from __future__ import annotations
 
 import json
@@ -24,7 +22,6 @@ def _format_award(amount: float | int | None, currency: str | None) -> str:
 
 
 def select_balanced_cs_items(items: list[dict], limit: int = 8) -> list[dict]:
-    """Ensure Discord digests mix CS hackathons, scholarships, and grants instead of one category."""
     priority_groups = [
         ("hackathon", 3),
         ("scholarship", 2),
@@ -76,7 +73,6 @@ def format_digest(items: list[dict], limit: int = 8) -> str:
 
 
 def write_daily_snapshots(items: list[dict], out_dir: Path | None = None) -> tuple[Path, Path]:
-    """Export live .ics calendar feed and Markdown table to data/."""
     target_dir = out_dir or (PROJECT_ROOT / "data")
     target_dir.mkdir(parents=True, exist_ok=True)
 
@@ -123,7 +119,6 @@ def run_daily_digest(
     write_snapshot: bool = True,
 ) -> int:
     load_env_file()
-    # Always ensure baseline UK CS hackathons, scholarships, and grants are present
     seed_demo_data(db_path)
 
     feeds = [f for f in load_feed_configs(get_feeds_path()) if f.get("enabled", True)]

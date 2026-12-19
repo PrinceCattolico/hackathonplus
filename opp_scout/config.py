@@ -1,5 +1,3 @@
-"""Environment configuration loader for hackathonplus."""
-
 from __future__ import annotations
 
 import os
@@ -13,7 +11,7 @@ def load_env_file(env_path: Path | None = None) -> None:
     if not target.exists():
         return
     try:
-        from dotenv import load_dotenv  # type: ignore
+        from dotenv import load_dotenv
 
         load_dotenv(target, override=False)
         return
