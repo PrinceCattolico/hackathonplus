@@ -4,10 +4,10 @@ PRODID:-//HackathonGrantScout//PythonSQL//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:hackathonplus UK CS Deadlines
 BEGIN:VEVENT
-UID:opp-1-20261225@opportunity-scout.local
-DTSTAMP:20261219T181141Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
+UID:opp-1-20261226@opportunity-scout.local
+DTSTAMP:20261220T181328Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
 SUMMARY:[HACKATHON DEADLINE] London Open Data & AI Hackathon
 DESCRIPTION:Organization: Civic Tech UK\nAward/Prize: GBP 15\,000.00\nEligibility: UK students\, developers\, and data engineers\nURL: https://devpost.com/hackathons\n\nBuild public-interest tools in Python and SQL using UK open transit\, housing\, and council datasets.
 LOCATION:London\, UK (Hybrid)
@@ -18,10 +18,10 @@ DESCRIPTION:3 days left: [HACKATHON DEADLINE] London Open Data & AI Hackathon
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:opp-2-20261231@opportunity-scout.local
-DTSTAMP:20261219T181141Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
+UID:opp-2-20270101@opportunity-scout.local
+DTSTAMP:20261220T181328Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
 SUMMARY:[HACKATHON DEADLINE] Midlands Python & Cloud Student Hackathon
 DESCRIPTION:Organization: East Midlands Tech Guild\nAward/Prize: GBP 6\,000.00\nEligibility: UK university students and recent graduates\nURL: https://devpost.com/hackathons\n\n48-hour build sprint focused on automation\, local UK APIs\, SQL analytics\, and developer tools.
 LOCATION:Northampton & Birmingham\, UK (Online)
@@ -32,10 +32,10 @@ DESCRIPTION:3 days left: [HACKATHON DEADLINE] Midlands Python & Cloud Student Ha
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:opp-5-20270103@opportunity-scout.local
-DTSTAMP:20261219T181141Z
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
+UID:opp-5-20270104@opportunity-scout.local
+DTSTAMP:20261220T181328Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
 SUMMARY:[BOUNTY DEADLINE] UK Open Banking SQLite & CLI Bounty
 DESCRIPTION:Organization: North West FinTech Lab\nAward/Prize: GBP 3\,000.00\nEligibility: UK-resident contributors and small teams\nURL: https://github.com/topics/hackathons\n\nBuild a Python CSV/Open-Banking transaction normalizer and recurring-spend SQL detector.
 LOCATION:Manchester\, UK (Remote)
@@ -46,10 +46,10 @@ DESCRIPTION:3 days left: [BOUNTY DEADLINE] UK Open Banking SQLite & CLI Bounty
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:opp-3-20270106@opportunity-scout.local
-DTSTAMP:20261219T181141Z
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270107
+UID:opp-3-20270107@opportunity-scout.local
+DTSTAMP:20261220T181328Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
 SUMMARY:[GRANT DEADLINE] UK Open-Source Software Microgrant
 DESCRIPTION:Organization: UKRI / Innovate UK\nAward/Prize: GBP 10\,000.00\nEligibility: UK-based independent developers and early-stage builders\nURL: https://www.ukri.org/opportunity/\n\nSeed funding for open-source data libraries\, SQLite tooling\, and public-sector automation projects in the UK.
 LOCATION:United Kingdom (Remote)
@@ -60,10 +60,10 @@ DESCRIPTION:3 days left: [GRANT DEADLINE] UK Open-Source Software Microgrant
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:opp-7-20270109@opportunity-scout.local
-DTSTAMP:20261219T181141Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
+UID:opp-7-20270110@opportunity-scout.local
+DTSTAMP:20261220T181328Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
 SUMMARY:[GRANT DEADLINE] DiRAC and GridPP8 funding review
 DESCRIPTION:Organization: UKRI Funding Opportunities RSS\nAward/Prize: GBP 0.00\nEligibility: UK CS students & developers / see listing\nURL: https://www.ukri.org/opportunity/dirac-and-gridpp8-funding-review/\n\nApply for funding to support the DiRAC and GridPP8 computing services. You must be based at a UK research organisation eligible for STFC funding. STFC
 LOCATION:United Kingdom
@@ -74,10 +74,10 @@ DESCRIPTION:3 days left: [GRANT DEADLINE] DiRAC and GridPP8 funding review
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:opp-4-20270114@opportunity-scout.local
-DTSTAMP:20261219T181141Z
-DTSTART;VALUE=DATE:20270114
-DTEND;VALUE=DATE:20270115
+UID:opp-4-20270115@opportunity-scout.local
+DTSTAMP:20261220T181328Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
 SUMMARY:[SCHOLARSHIP DEADLINE] UK Computing & Data Engineering Bursary
 DESCRIPTION:Organization: British Computing Alliance\nAward/Prize: GBP 4\,000.00\nEligibility: UK undergraduate and postgraduate CS / Data Science students\nURL: https://www.ucas.com/finance/scholarships-grants-and-bursaries\n\nAnnual bursary supporting UK students building public software and data engineering portfolios.
 LOCATION:United Kingdom
@@ -88,10 +88,10 @@ DESCRIPTION:3 days left: [SCHOLARSHIP DEADLINE] UK Computing & Data Engineering 
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:opp-6-20270128@opportunity-scout.local
-DTSTAMP:20261219T181141Z
-DTSTART;VALUE=DATE:20270128
-DTEND;VALUE=DATE:20270129
+UID:opp-6-20270129@opportunity-scout.local
+DTSTAMP:20261220T181328Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
 SUMMARY:[FELLOWSHIP DEADLINE] UK Public Data & Climate Analytics Fellowship
 DESCRIPTION:Organization: Scottish Data Institute\nAward/Prize: GBP 12\,000.00\nEligibility: Early-career UK analysts and Python/SQL engineers\nURL: https://www.ukri.org/opportunity/\n\n12-week paid UK fellowship analyzing public energy and environmental telemetry with Python and SQL.
 LOCATION:Edinburgh\, UK (Hybrid / Remote UK)
